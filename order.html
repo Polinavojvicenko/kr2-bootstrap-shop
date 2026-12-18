@@ -1,1 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Форма заявки на собаку — Bootstrap.">
+  <title>Заявка — Верный друг</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Верный друг</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalog.html">Собаки</a></li>
+          <li class="nav-item"><a class="nav-link" href="product.html">Карточка</a></li>
+          <li class="nav-item"><a class="nav-link active" href="order.html">Заявка</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#popular">Часто просматриваемые</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
+  <main class="py-5">
+    <div class="container">
+      <h1 class="mb-4">Заявка на собаку</h1>
+
+      <div class="row">
+        <div class="col-12 col-lg-8">
+          <div class="alert alert-success d-none" id="formSuccess" role="alert">
+            Заявка отправлена! Мы свяжемся с вами.
+          </div>
+
+          <form id="orderForm" class="row g-3" novalidate>
+            <div class="col-12 col-md-6">
+              <label for="order-name" class="form-label">Имя *</label>
+              <input type="text" class="form-control" id="order-name" name="name" required>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="order-email" class="form-label">E-mail *</label>
+              <div class="input-group">
+                <span class="input-group-text">@</span>
+                <input type="email" class="form-control" id="order-email" name="email" required>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="order-phone" class="form-label">Телефон *</label>
+              <input type="tel" class="form-control" id="order-phone" name="phone" required>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="order-dog" class="form-label">Собака *</label>
+              <select class="form-select" id="order-dog" name="dog" required>
+                <option value="">Выберите собаку</option>
+                <option value="milo">Мило</option>
+                <option value="luna">Луна</option>
+                <option value="rex">Рекс</option>
+                <option value="bella">Белла</option>
+              </select>
+            </div>
+
+            <div class="col-12">
+              <label for="order-comment" class="form-label">Комментарий</label>
+              <textarea class="form-control" id="order-comment" name="comment" rows="4"></textarea>
+            </div>
+
+            <div class="col-12">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="order-agreement" name="agreement" required>
+                <label class="form-check-label" for="order-agreement">
+                  Согласен на обработку данных *
+                </label>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <button type="submit" class="btn btn-success">Отправить</button>
+              <a href="catalog.html" class="btn btn-outline-secondary">Назад к собакам</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer py-4 mt-5">
+    <div class="container text-center">
+      <p class="mb-0">Приют «Верный друг» — учебный проект</p>
+    </div>
+  </footer>
+
+  <a href="#" class="btn btn-success to-top" aria-label="Наверх">↑</a>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const form = document.getElementById('orderForm');
+    const success = document.getElementById('formSuccess');
+    if (form && success) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (form.checkValidity()) {
+          success.classList.remove('d-none');
+          form.reset();
+          form.classList.remove('was-validated');
+        } else {
+          form.classList.add('was-validated');
+        }
+      });
+    }
+  </script>
+</body>
+</html>
