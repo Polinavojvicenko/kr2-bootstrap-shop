@@ -21,7 +21,7 @@ Bootstrap подключён локально, без использования
 Собственный файл `css/custom.css` подключается после Bootstrap.
 
 ## Структура проекта
-(images/structure.png)
+images/structure.png
 
 ## Страницы проекта
 - `index.html` — главная: navbar, hero, часто просматриваемые собаки, преимущества, accordion с вопросами.
