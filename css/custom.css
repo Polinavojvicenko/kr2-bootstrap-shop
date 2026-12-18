@@ -1,1 +1,82 @@
+:root {
+  --brand: #20b2aa;
+  --brand-dark: #178a83;
+  --brand-light: #e6f5f4;
+}
 
+body {
+  background-color: #fbfdfd;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, var(--brand-light) 0%, #ffffff 100%);
+  padding: 64px 0;
+}
+
+.hero__title {
+  color: var(--brand-dark);
+}
+
+/* Карточки */
+.product-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.5rem 1rem rgb(32 178 170 / 20%);
+}
+
+.product-card__image {
+  height: 220px;
+  object-fit: cover;
+  background: var(--brand-light);
+}
+
+/* Бейджи */
+.badge--soft {
+  background-color: var(--brand-light);
+  color: var(--brand-dark);
+}
+
+/* Навигация */
+.navbar-brand {
+  font-weight: 700;
+  color: var(--brand-dark) !important;
+}
+
+.nav-link.active {
+  font-weight: 700;
+  border-bottom: 2px solid var(--brand);
+}
+
+/* Таблица */
+.specs-table thead th {
+  background-color: var(--brand);
+  color: #fff;
+}
+
+/* Кнопка «наверх» */
+.to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1050;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Футер */
+.site-footer {
+  background-color: var(--brand-dark);
+  color: #fff;
+}
+
+.site-footer a {
+  color: #e6f5f4;
+}
