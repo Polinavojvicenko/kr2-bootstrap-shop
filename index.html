@@ -1,1 +1,184 @@
 
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Приют «Верный друг» — раздача собак на Bootstrap.">
+  <title>Верный друг — Bootstrap</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Верный друг</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalog.html">Собаки</a></li>
+          <li class="nav-item"><a class="nav-link" href="product.html">Карточка</a></li>
+          <li class="nav-item"><a class="nav-link" href="order.html">Заявка</a></li>
+          <li class="nav-item"><a class="nav-link" href="#popular">Часто просматриваемые</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <h1 class="hero__title display-5 fw-bold">Подари собаке дом</h1>
+          <p class="lead">Приют «Верный друг»: все псы привиты, стерилизованы и ждут любящих хозяев.</p>
+          <a class="btn btn-success me-2" href="catalog.html">Посмотреть собак</a>
+          <button class="btn btn-outline-success" data-bs-toggle="modal" data-bs-target="#supportModal">Поддержать приют</button>
+        </div>
+        <div class="col-lg-4">
+          <div class="alert alert-info mb-0" role="alert">
+            <strong>Бесплатно.</strong> Мы проверяем только условия жизни.
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="py-5" id="popular">
+      <div class="container">
+        <h2 class="mb-4">Часто просматриваемые</h2>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100">
+              <span class="badge bg-success position-absolute top-0 end-0 m-2">Очень ласковый</span>
+              <img src="images/dog-1.jpg" class="card-img-top product-card__image" alt="Пёс Мило">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h5">Мило</h3>
+                <p class="card-text">Метис, 2 года. Ласковый, любит детей.</p>
+                <p class="fw-bold mt-auto">Бесплатно</p>
+                <a class="btn btn-success" href="product.html">Подробнее</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100">
+              <span class="badge badge--soft position-absolute top-0 end-0 m-2">Один в семье</span>
+              <img src="images/dog-2.jpg" class="card-img-top product-card__image" alt="Собака Луна">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h5">Луна</h3>
+                <p class="card-text">Хаски, 3 года. Активная, нужен двор.</p>
+                <p class="fw-bold mt-auto">Бесплатно</p>
+                <a class="btn btn-success" href="order.html">Забрать</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100">
+              <span class="badge bg-danger position-absolute top-0 end-0 m-2">Срочно ищет дом</span>
+              <img src="images/dog-3.jpg" class="card-img-top product-card__image" alt="Пёс Рекс">
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h5">Рекс</h3>
+                <p class="card-text">Овчарка, 5 лет. Спокойный, приучен к поводку.</p>
+                <p class="fw-bold mt-auto">Бесплатно</p>
+                <a class="btn btn-success" href="order.html">Забрать</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-light" id="advantages">
+      <div class="container">
+        <h2 class="mb-4">Почему у нас</h2>
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <div class="p-4 bg-white border rounded h-100">
+              <h3 class="h5">Все привиты</h3>
+              <p class="mb-0">Вакцинация и стерилизация проведены.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="p-4 bg-white border rounded h-100">
+              <h3 class="h5">Помощь после переезда</h3>
+              <p class="mb-0">Куратор остаётся на связи.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="p-4 bg-white border rounded h-100">
+              <h3 class="h5">Бесплатно</h3>
+              <p class="mb-0">Мы не берём деньги за собаку.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <h2 class="mb-4">Частые вопросы</h2>
+        <div class="accordion" id="faq">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqHeading1">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="true" aria-controls="faqCollapse1">
+                Как забрать собаку?
+              </button>
+            </h2>
+            <div id="faqCollapse1" class="accordion-collapse collapse show" aria-labelledby="faqHeading1" data-bs-parent="#faq">
+              <div class="accordion-body">
+                Оставьте заявку на сайте, мы свяжемся и пригласим на знакомство.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqHeading2">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
+                Это правда бесплатно?
+              </button>
+            </h2>
+            <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#faq">
+              <div class="accordion-body">
+                Да, мы не берём деньги за собаку, но проверяем условия жизни.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer py-4 mt-5">
+    <div class="container text-center">
+      <p class="mb-0">Приют «Верный друг» — учебный проект</p>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="supportModal" tabindex="-1" aria-labelledby="supportModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="supportModalLabel">Поддержать приют</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <div class="modal-body">
+          <p>Перевод по СБП: <strong>+7 900 000-00-00</strong></p>
+          <p>Карта: <strong>2200 0000 0000 0000</strong></p>
+          <p class="mb-0">Напишите на <a href="mailto:hello@verniy-drug.ru">hello@verniy-drug.ru</a>, чтобы мы прислали отчёт.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#" class="btn btn-success to-top" aria-label="Наверх">↑</a>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
