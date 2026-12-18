@@ -29,8 +29,9 @@ body {
 }
 
 .product-card__image {
-  height: 220px;
+  height: 240px;
   object-fit: cover;
+  object-position: center 20%; /* подняла фото собак */
   background: var(--brand-light);
 }
 
