@@ -1,1 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Пёс Мило — карточка товара на Bootstrap.">
+  <title>Мило — Верный друг</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Верный друг</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalog.html">Собаки</a></li>
+          <li class="nav-item"><a class="nav-link active" href="product.html">Карточка</a></li>
+          <li class="nav-item"><a class="nav-link" href="order.html">Заявка</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#popular">Часто просматриваемые</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
+  <main class="py-5">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Главная</a></li>
+          <li class="breadcrumb-item"><a href="catalog.html">Собаки</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Мило</li>
+        </ol>
+      </nav>
+
+      <div class="row g-4">
+        <div class="col-12 col-lg-6">
+          <div class="card product-card">
+            <span class="badge bg-success position-absolute top-0 end-0 m-2">Очень ласковый</span>
+            <img src="images/dog-1.jpg" class="card-img-top product-card__image" alt="Пёс Мило">
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-6">
+          <h1 class="mb-3">Мило</h1>
+          <p class="lead">Метис, 2 года. Очень ласковый, любит детей и долгие прогулки.</p>
+          <p class="fs-4 fw-bold">Бесплатно</p>
+          <a class="btn btn-success me-2" href="order.html">Оставить заявку</a>
+          <button class="btn btn-outline-success" data-bs-toggle="modal" data-bs-target="#supportModal">Поддержать приют</button>
+        </div>
+      </div>
+
+      <div class="row mt-5">
+        <div class="col-12">
+          <table class="table table-striped specs-table">
+            <caption class="text-muted">Характеристики и здоровье</caption>
+            <thead>
+              <tr>
+                <th scope="col">Параметр</th>
+                <th scope="col">Значение</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Порода</td><td>Метис</td></tr>
+              <tr><td>Возраст</td><td>2 года</td></tr>
+              <tr><td>Размер</td><td>Средний (до 20 кг)</td></tr>
+              <tr><td>Прививки</td><td>Все сделаны</td></tr>
+              <tr><td>Стерилизация</td><td>Да</td></tr>
+              <tr><td>Отношение к детям</td><td>Отличное</td></tr>
+              <tr><td>Отношение к кошкам</td><td>Ладит</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer py-4 mt-5">
+    <div class="container text-center">
+      <p class="mb-0">Приют «Верный друг» — учебный проект</p>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="supportModal" tabindex="-1" aria-labelledby="supportModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="supportModalLabel">Поддержать приют</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <div class="modal-body">
+          <p class="mb-0">Перевод по СБП: <strong>+7 900 000-00-00</strong></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#" class="btn btn-success to-top" aria-label="Наверх">↑</a>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
